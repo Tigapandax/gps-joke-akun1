@@ -3,8 +3,7 @@ import { join } from "node:path";
 
 // The GPS Has No Idea Where You Are: one spoken GPS line to a lost driver,
 // 1-200 chars, calm navigation register, no stale "recalculating" gag.
-const ENTRY =
-  "You are about 10 minutes from your destination, give or take the destination itself, but the 10 minutes are very solid.";
+const ENTRY = "You are 10 minutes from your destination, give or take a destination.";
 const MAX = 200;
 const NAV_CUE = /(turn|continue|proceed|arriv|destination|route|miles?|feet|head|exit|u-turn)/i;
 
